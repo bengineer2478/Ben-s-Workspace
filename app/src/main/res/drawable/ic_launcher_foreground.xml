@@ -1,0 +1,30 @@
+<?xml version="1.0" encoding="utf-8"?>
+<vector xmlns:android="http://schemas.android.com/apk/res/android"
+    android:width="108dp"
+    android:height="108dp"
+    android:viewportWidth="108"
+    android:viewportHeight="108">
+    <!-- Outer Breathing Aura Glow -->
+    <path
+        android:pathData="M 54, 54 m -20, 0 a 20,20 0 1,1 40,0 a 20,20 0 1,1 -40,0"
+        android:strokeWidth="2"
+        android:strokeColor="#402DD4BF"
+        android:fillColor="#00000000" />
+        
+    <!-- Stylized Bell representing peace and meditation -->
+    <path
+        android:pathData="M54,28 C46,28 40,36 40,46 C40,56 34,62 34,64 L74,64 C74,62 68,56 68,46 C68,36 62,28 54,28 Z"
+        android:fillColor="#2DD4BF" />
+        
+    <!-- Clapper of the bell -->
+    <path
+        android:pathData="M54,64 m -3, 0 a 3,3 0 1,0 6,0 a 3,3 0 1,0 -6,0"
+        android:fillColor="#3B82F6" />
+
+    <!-- A small serene ring element on top of the bell -->
+    <path
+        android:pathData="M54,28 m -3, 0 a 3,3 0 1,0 6,0 a 3,3 0 1,0 -6,0"
+        android:strokeWidth="1.5"
+        android:strokeColor="#FFFFFF"
+        android:fillColor="#00000000" />
+</vector>

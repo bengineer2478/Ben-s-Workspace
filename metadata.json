@@ -1,0 +1,6 @@
+{
+  "name": "BreathBell",
+  "description": "A clean, calming breathing exercise app with customizable box breathing, 4-7-8 style timers, statistics, and presets.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
